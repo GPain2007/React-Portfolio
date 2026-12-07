@@ -148,11 +148,13 @@ Open problems are tracked in [GitHub Issues](https://github.com/GPain2007/React-
 - The 8 MB header video is fully preloaded on every visit, including on phones
 - Create React App is deprecated; moving to Vite and Vitest is planned
 - Animations don't respect the visitor's "reduce motion" setting
+- Deploys to Hostinger are failing (the FTP host in the `HOSTINGER_FTP_SERVER` secret can't be resolved), so the live site is behind `main`
 
 ## Recent changes
 
 This log is kept up to date by a weekly review.
 
+- **2026-12-03:** Deploy workflow now uses `actions/checkout@v5`, `actions/setup-node@v5` and `actions/upload-artifact@v6`. The build still runs on Node 20.
 - **2026-11-20:** Removed the Musicology project card; its Heroku demo is no longer live.
 - **2026-11-20:** Updated the résumé PDF and the SkipForward bullet on the site to match ("cutting response times by 92%").
 - **2026-11-20:** Footer copyright now shows the current year instead of a hardcoded 2024.
